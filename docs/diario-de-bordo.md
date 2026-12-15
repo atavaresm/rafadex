@@ -9,6 +9,14 @@
 
 ---
 
+## 15/12/2026, 09:10 — Labirintos para imprimir
+
+A página "Para imprimir" ganhou o terceiro PDF: 10 labirintos Pokémon, do mais fácil ao grande desafio (v1.14.0). A primeira leva ficou fácil demais, então o nº 1 agora começa no nível que era do nº 5. Saem do `tools/makeMazes.py`, no alfabetizacao. A etiqueta "Novo" volta a aparecer no menu para quem já tinha aberto a página.
+
+Pendente: testar o download no iPhone com o app instalado.
+
+---
+
 ## 15/12/2026, 08:43 — Para imprimir: caderno e iniciais pra pintar
 
 A Pokédex ganhou uma página pra baixar PDF: o caderno de atividades, agora sem o nome do Rafael pra qualquer família usar, e um de pintar só com os iniciais das 9 gerações. O resto dos desenhos ficou fora da v1. O caderno caiu de 26 pra 19 MB só mudando o jeito de gravar os pontinhos das letras. Também coloquei a etiqueta "Novo" no menu e em cada arquivo, que some depois do toque, e o Worker do amaix-dev-proxy conta os downloads.
