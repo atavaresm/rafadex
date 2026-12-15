@@ -4,6 +4,21 @@ All notable changes to RafaDex by version. Dates are when each version shipped t
 production (GitHub Pages). See `docs/diario-de-bordo.md` for the full story behind
 each round.
 
+## v1.13.0 — 2026-12-15
+
+### Added
+- A "Para imprimir" page in the ☰ menu with two free PDFs to download: the Pokémon
+  activity notebook (32 pages, no child's name) and the starters of all nine
+  generations to color (9 pages). They are not part of the offline cache.
+- "Novo" tags: on the ☰ button and its "Para imprimir" item until the page is opened,
+  and on each file until it is downloaded (remembered on the device).
+
+### Changed
+- Christmas theme: burgundy instead of red, and a Santa hat on the header's Pokéball and
+  on the app icon (green background). The icons have new file names because the site
+  caches images for 30 days; phones with the app installed keep the old icon until it
+  is added to the home screen again.
+
 ## v1.12.0 — 2026-10-27
 
 ### Added

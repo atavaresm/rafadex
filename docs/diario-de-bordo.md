@@ -9,6 +9,16 @@
 
 ---
 
+## 15/12/2026, 08:43 — Para imprimir: caderno e iniciais pra pintar
+
+A Pokédex ganhou uma página pra baixar PDF: o caderno de atividades, agora sem o nome do Rafael pra qualquer família usar, e um de pintar só com os iniciais das 9 gerações. O resto dos desenhos ficou fora da v1. O caderno caiu de 26 pra 19 MB só mudando o jeito de gravar os pontinhos das letras. Também coloquei a etiqueta "Novo" no menu e em cada arquivo, que some depois do toque, e o Worker do amaix-dev-proxy conta os downloads.
+
+Na mesma versão entrou o clima de Natal: fundo bordô e gorro de Papai Noel na bolinha da barra de cima e no ícone do app, que agora é verde.
+
+Pendente: testar o download no iPhone com o app instalado na tela de início.
+
+---
+
 ## 27/10/2026, 13:20 — Compartilhar ganhou lugar próprio no menu
 
 O QR code e o botão "Compartilhar link" ficavam no fim da página Sobre, embaixo do texto
