@@ -16,7 +16,7 @@
 <rect x="-100" y="-8" width="200" height="16" fill="#222"/>
 <circle r="37" fill="#222"/>
 <circle r="28" fill="#fff"/>
-<text y="15" text-anchor="middle" font-family="Baloo 2" font-weight="700" font-size="43" fill="#e3350d">R</text>
+<text y="15" text-anchor="middle" font-family="'Baloo 2'" font-weight="700" font-size="43" fill="#e3350d">R</text>
 <g transform="rotate(-14)">
 <g stroke="#222" stroke-width="5" stroke-linejoin="round">
 <path d="M-74,-64 C-66,-128 -34,-170 14,-172 C62,-174 104,-146 116,-92 C92,-112 76,-112 66,-104 C72,-90 75,-78 76,-64 Z" fill="#b5121b"/>
