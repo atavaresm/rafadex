@@ -6,8 +6,8 @@ const SHELL_CORE = ["./", "index.html", "style.css", "app.js", "version.js", "au
   "capture.js", "battle.js", "data/dex.js", "data/type-icons.js", "manifest.json",
   "assets/fonts/baloo2.woff2", "assets/fonts/quicksand.woff2",
   "assets/fonts/materialsymbolsrounded.woff2"];
-const SHELL_OPTIONAL = ["assets/icons/icon-180.png", "assets/icons/icon-192.png",
-  "assets/icons/icon-512.png", "assets/qr-share.svg"];
+const SHELL_OPTIONAL = ["assets/icons/icon-natal-180.png", "assets/icons/icon-natal-192.png",
+  "assets/icons/icon-natal-512.png", "assets/icons/hat.svg", "assets/qr-share.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {

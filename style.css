@@ -228,3 +228,10 @@ button { font: inherit; border: none; cursor: pointer; }
 .empty-favs .pokeball { width: 72px; height: 72px; }
 .empty-favs .pokeball::after { width: 20px; height: 20px; }
 .empty-favs p { margin: 0; }
+
+/* Christmas theme (v1.13.0). To undo it: delete this block and point index.html,
+   manifest.json and sw.template.js back to icon-*.png and the #e3350d theme color. */
+:root { --brand: #6f0d14; }
+.app-header .ball { position: relative; width: 23px; height: 23px; margin-top: 11px; }
+.app-header .ball::before { content: ""; position: absolute; left: -5px; top: -15px; width: 32px;
+  height: 18px; background: url("assets/icons/hat.svg") center / contain no-repeat; }

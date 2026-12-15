@@ -13,6 +13,12 @@ each round.
 - "Novo" tags: on the ☰ button and its "Para imprimir" item until the page is opened,
   and on each file until it is downloaded (remembered on the device).
 
+### Changed
+- Christmas theme: burgundy instead of red, and a Santa hat on the header's Pokéball and
+  on the app icon (green background). The icons have new file names because the site
+  caches images for 30 days; phones with the app installed keep the old icon until it
+  is added to the home screen again.
+
 ## v1.12.0 — 2026-10-27
 
 ### Added
