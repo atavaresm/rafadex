@@ -24,6 +24,10 @@ All 1025 Pokémon; UI is image/color/sound only, copy in pt-BR; repo artifacts i
 - Vanilla JS, hash routing (`#home`, `#type/fire`, `#dex/25`, `#game`), data via
   `<script>` tags (`window.DEX`, `window.TYPES`) — never fetch() for data.
 - `sw.js`: precache shell + Gen 1; runtime cache-on-demand; parent "download gen" control.
+- `printables/*.pdf`: the "Para imprimir" downloads, built in `~/project/alfabetizacao`
+  (`tools/makePublic.py`) and copied here; list them in `PRINTABLES` (`app.js`), with
+  `isNew: true` to show the "Novo" tags. Kept outside `assets/` so the service worker never
+  caches them. Downloads are counted by the Worker in `~/project/amaix-dev-proxy`.
 - All URLs relative (GitHub Pages serves under `/rafadex/`).
 - Python style: house STANDARDS (PascalCase/lowerCamelCase, no snake_case), ruff 100.
 
