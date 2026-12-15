@@ -4,6 +4,13 @@ All notable changes to RafaDex by version. Dates are when each version shipped t
 production (GitHub Pages). See `docs/diario-de-bordo.md` for the full story behind
 each round.
 
+## v1.14.0 — 2026-12-15
+
+### Added
+- "Labirintos Pokémon" on the "Para imprimir" page: ten A4 mazes to print, from easy to
+  hard (two round, one heart-shaped, two with coins or fruit to count). The "Novo" tag
+  comes back on the ☰ menu until the page is opened again.
+
 ## v1.13.0 — 2026-12-15
 
 ### Added
